@@ -1,0 +1,26 @@
+{
+  "name": "brain-game-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/miraj0072004/brain-game-backend.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/miraj0072004/brain-game-backend/issues"
+  },
+  "homepage": "https://github.com/miraj0072004/brain-game-backend#readme",
+  "description": "",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "google-auth-library": "^10.2.1",
+    "mongodb": "^6.18.0"
+  }
+}
